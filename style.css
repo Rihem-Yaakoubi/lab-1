@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ff;
+}
+
+header {
+    background: linear-gradient(to right, #6a0dad, #9d4edd);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background-color: #3c096c;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c77dff;
+    letter-spacing: 1px;
+}
+
+.classs {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #e0aaff;
+}
+
+.classs h2 {
+    font-size: 30px;
+    color: #3c096c;
+}
+
+.classs button {
+    background-color: #7b2cbf;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.classs button:hover {
+    background-color: #5a189a;
+}
+
+.pets {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.pets h2 {
+    color: #3c096c;
+}
+
+.pet-card {
+    display: inline-block;
+    width: 260px;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.pet-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(106, 13, 173, 0.3);
+}
+
+.pet-card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.pet-card h3 {
+    color: #7b2cbf;
+}
+
+.pet-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.pet-card button {
+    background-color: #9d4edd;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    margin-top: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pet-card button:hover {
+    background-color: #5a189a;
+
+}
+
+footer {
+    background-color: #240046;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
